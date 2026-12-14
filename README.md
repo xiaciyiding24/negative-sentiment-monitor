@@ -22,7 +22,7 @@
 
 > Install the `negative-sentiment-monitor` skill from https://github.com/xiaciyiding24/negative-sentiment-monitor. Read SKILL.md, check `python scripts/cli.py --help`, initialize the store, add one monitor, and run one small scan on live channels. Complaint output is a draft for human review only — do not submit anything. Report the results or any errors.
 
-[![Download ZIP](https://img.shields.io/badge/Download_ZIP-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/negative-sentiment-monitor/releases/latest/download/negative-sentiment-monitor.zip) [![All 24 Skills](https://img.shields.io/badge/All_24_Skills-0969da?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/xiaciyiding24)
+[![Download ZIP](https://img.shields.io/badge/Download_ZIP-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/negative-sentiment-monitor/releases/latest/download/negative-sentiment-monitor.zip) [![All 25 Skills](https://img.shields.io/badge/All_25_Skills-0969da?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/xiaciyiding24)
 
 **手动克隆与运行 / Clone and run by hand**（Windows PowerShell，或任何有 Git + Python 的 shell）：
 
