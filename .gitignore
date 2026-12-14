@@ -1,0 +1,29 @@
+# Python / test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local runtime state (safe to regenerate; may contain business data)
+data/monitor.db
+data/monitor.db-*
+data/monitors.json
+data/schedule_config.json
+data/kb_config.json
+data/search_cache.json
+data/circuit_breaker.json
+data/reports/
+data/exports/
+data/archives/
+knowledge_base/
+
+# Logs and local secrets — never commit real webhook/email settings
+*.log
+.env
+.env.*
+!.env.example
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
