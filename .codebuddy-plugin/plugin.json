@@ -1,0 +1,45 @@
+{
+  "name": "negative-sentiment-monitor",
+  "version": "3.0.0",
+  "description": "负面舆情监控与投诉方案生成工具：45 个采集位（4 条在线通道）、252 个负面词、25 条规则，带溯源/核实参考信号、SQLite 留档、告警与实验性日报；投诉只出待审草稿，不自动提交。",
+  "displayName": {
+    "zh": "舆情监控助手",
+    "en": "Sentiment Monitor"
+  },
+  "displayDescription": {
+    "zh": "45 个采集位（4 条在线通道）、252 个负面词与 25 条规则；投诉只生成待审草稿",
+    "en": "Negative sentiment monitoring & complaint drafting: 45 source slots (4 live), 252 terms, 25 rules. Drafts only."
+  },
+  "categoryId": "07-OfficeAutomation",
+  "expertType": "office",
+  "agentName": "舆情监控助手",
+  "profession": {
+    "zh": "公关媒体专家",
+    "en": "PR Media Expert"
+  },
+  "tags": [
+    {"zh": "舆情监控", "en": "Sentiment Monitor"},
+    {"zh": "溯源核实", "en": "Source Tracing"},
+    {"zh": "投诉处理", "en": "Complaint Handler"}
+  ],
+  "avatar": "",
+  "agents": ["agents/negative-sentiment-monitor.md"],
+  "defaultInitPrompt": {
+    "zh": "扫描全部平台并溯源核实负面舆情",
+    "en": "Scan all platforms and verify negative sentiment with source tracing"
+  },
+  "quickPrompts": [
+    {
+      "zh": "扫描全部平台并溯源核实负面舆情",
+      "en": "Scan all platforms and verify negative sentiment with source tracing"
+    },
+    {
+      "zh": "添加监控对象",
+      "en": "Add monitoring target"
+    },
+    {
+      "zh": "查询今天的溯源核实结果",
+      "en": "Query today's source tracing and verification results"
+    }
+  ]
+}

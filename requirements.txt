@@ -1,0 +1,17 @@
+# negative-sentiment-monitor v2.0.0 依赖声明
+# 全部为可选依赖：缺失时对应功能自动降级，不影响核心测试运行
+
+# HTTP 请求（爬虫在线通道 / webhook / ima、dify 适配器）
+requests>=2.28
+
+# 报告导出
+openpyxl>=3.0        # Excel（缺失降级 CSV）
+python-docx>=0.8.11  # Word（缺失降级 TXT）
+matplotlib>=3.5      # 图表（缺失跳过图表生成）
+wordcloud>=1.8       # 词云图（可选中的可选）
+
+# 浏览器自动化（投诉提交 / 复杂反爬场景，可选）
+playwright>=1.40
+
+# 测试
+pytest>=7.0

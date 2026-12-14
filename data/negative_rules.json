@@ -1,0 +1,177 @@
+[
+  {
+    "name": "虚假宣传",
+    "type": "keyword",
+    "keywords": ["虚假宣传", "夸大宣传", "误导消费者", "虚假广告", "夸大功效", "虚构事实"],
+    "severity": "serious",
+    "confidence": 0.8
+  },
+  {
+    "name": "质量问题",
+    "type": "keyword",
+    "keywords": ["质量问题", "不合格", "缺陷", "故障", "三无产品", "假冒伪劣", "以次充好"],
+    "severity": "normal",
+    "confidence": 0.7
+  },
+  {
+    "name": "安全事故",
+    "type": "keyword",
+    "keywords": ["安全事故", "重大事故", "人员伤亡", "死亡", "重伤", "重大安全事故"],
+    "severity": "urgent",
+    "confidence": 0.9
+  },
+  {
+    "name": "违法违规",
+    "type": "keyword",
+    "keywords": ["违法违规", "处罚", "罚款", "警告", "通报批评", "责令整改", "停业整顿"],
+    "severity": "serious",
+    "confidence": 0.8
+  },
+  {
+    "name": "投诉举报",
+    "type": "keyword",
+    "keywords": ["投诉", "举报", "维权", "曝光", "索赔", "退款", "退货"],
+    "severity": "normal",
+    "confidence": 0.6
+  },
+  {
+    "name": "破产倒闭",
+    "type": "keyword",
+    "keywords": ["破产", "倒闭", "跑路", "失联", "暴雷", "爆雷", "卷款跑路"],
+    "severity": "urgent",
+    "confidence": 0.9
+  },
+  {
+    "name": "金融诈骗",
+    "type": "keyword",
+    "keywords": ["诈骗", "非法集资", "传销", "洗钱", "庞氏骗局", "资金盘", "杀猪盘", "套路贷"],
+    "severity": "urgent",
+    "confidence": 0.9
+  },
+  {
+    "name": "数据泄露",
+    "type": "keyword",
+    "keywords": ["数据泄露", "隐私侵犯", "信息泄露", "个人信息泄露", "用户数据泄露"],
+    "severity": "serious",
+    "confidence": 0.8
+  },
+  {
+    "name": "环境污染",
+    "type": "keyword",
+    "keywords": ["环境污染", "污染排放", "环保违规", "偷排", "超标排放"],
+    "severity": "serious",
+    "confidence": 0.8
+  },
+  {
+    "name": "食品安全",
+    "type": "keyword",
+    "keywords": ["食品安全", "食品污染", "过期食品", "变质食品", "添加剂超标"],
+    "severity": "urgent",
+    "confidence": 0.9
+  },
+  {
+    "name": "财务造假",
+    "type": "keyword",
+    "keywords": ["财务造假", "业绩造假", "数据造假", "虚增收入", "虚增利润", "隐瞒债务"],
+    "severity": "urgent",
+    "confidence": 0.9
+  },
+  {
+    "name": "内幕交易",
+    "type": "keyword",
+    "keywords": ["内幕交易", "操纵市场", "操纵股价", "老鼠仓", "利益输送"],
+    "severity": "urgent",
+    "confidence": 0.9
+  },
+  {
+    "name": "恶意诋毁",
+    "type": "keyword",
+    "keywords": ["恶意诋毁", "诽谤", "造谣", "传谣", "虚假信息", "不实信息", "假新闻"],
+    "severity": "serious",
+    "confidence": 0.8
+  },
+  {
+    "name": "劳动纠纷",
+    "type": "keyword",
+    "keywords": ["拖欠工资", "克扣工资", "加班费", "996", "007", "过劳", "职场PUA"],
+    "severity": "serious",
+    "confidence": 0.7
+  },
+  {
+    "name": "房产纠纷",
+    "type": "keyword",
+    "keywords": ["烂尾楼", "延期交房", "质量缺陷", "面积缩水", "房产纠纷"],
+    "severity": "serious",
+    "confidence": 0.7
+  },
+  {
+    "name": "教育乱象",
+    "type": "keyword",
+    "keywords": ["培训贷", "退费难", "卷款跑路", "无证办学", "超前教学", "教育乱象"],
+    "severity": "serious",
+    "confidence": 0.7
+  },
+  {
+    "name": "医疗纠纷",
+    "type": "keyword",
+    "keywords": ["医疗事故", "医疗纠纷", "过度医疗", "非法行医", "夸大疗效"],
+    "severity": "serious",
+    "confidence": 0.8
+  },
+  {
+    "name": "知识产权侵权",
+    "type": "keyword",
+    "keywords": ["抄袭", "剽窃", "盗版", "山寨", "假冒", "仿冒", "傍名牌", "商标侵权", "专利侵权"],
+    "severity": "serious",
+    "confidence": 0.8
+  },
+  {
+    "name": "网络暴力",
+    "type": "keyword",
+    "keywords": ["网络暴力", "网暴", "人肉搜索", "恶意攻击", "侮辱诽谤", "名誉侵权"],
+    "severity": "serious",
+    "confidence": 0.8
+  },
+  {
+    "name": "消费欺诈",
+    "type": "keyword",
+    "keywords": ["价格欺诈", "霸王条款", "强制消费", "诱导消费", "割韭菜", "智商税"],
+    "severity": "serious",
+    "confidence": 0.7
+  },
+  {
+    "name": "售后服务差",
+    "type": "keyword",
+    "keywords": ["售后差", "服务差", "态度恶劣", "推诿", "拖延", "拒绝退款", "拒绝退货"],
+    "severity": "normal",
+    "confidence": 0.6
+  },
+  {
+    "name": "物流问题",
+    "type": "keyword",
+    "keywords": ["虚假发货", "不发货", "少发货", "发错货", "货不对板", "物流慢"],
+    "severity": "normal",
+    "confidence": 0.6
+  },
+  {
+    "name": "税务违规",
+    "type": "keyword",
+    "keywords": ["偷税漏税", "逃税", "避税", "偷逃税款", "虚开发票"],
+    "severity": "serious",
+    "confidence": 0.8
+  },
+  {
+    "name": "高管违规",
+    "type": "keyword",
+    "keywords": ["贪污", "腐败", "受贿", "行贿", "权钱交易", "侵占资产", "挪用资金"],
+    "severity": "urgent",
+    "confidence": 0.9
+  },
+  {
+    "name": "投诉无门",
+    "type": "keyword",
+    "keywords": ["投诉无门", "维权难", "不作为", "乱作为", "推诿扯皮"],
+    "severity": "normal",
+    "confidence": 0.6
+  }
+]

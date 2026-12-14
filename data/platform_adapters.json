@@ -1,0 +1,521 @@
+{
+  "version": "2.0",
+  "description": "平台特性适配器 - 针对各平台字数限制和投诉偏好优化",
+  "platforms": {
+    "weibo": {
+      "name": "微博",
+      "max_length": 500,
+      "preferred_categories": ["rumor_disinformation", "defamation_slander", "privacy_violation"],
+      "features": {
+        "supports_image": true,
+        "supports_link": true,
+        "requires_login": true,
+        "response_time": "1-3天",
+        "takedown_rate": 0.78,
+        "complaint_type": "侵权投诉",
+        "fast_channel": true,
+        "tips_priority": "证据+影响+诉求"
+      },
+      "complaint_tips": [
+        "提供微博原文链接（必填）",
+        "截图保存证据（建议）",
+        "重点说明对企业/个人的实际影响",
+        "引用《网络安全法》等法律法规"
+      ],
+      "template_short": "【举报】{url}\n【类型】{category}\n【问题】{reason_short}\n【依据】{legal_short}\n【诉求】请删除并处理",
+      "template_full": "尊敬的微博平台：\n\n举报对象：{url}\n发布者：{author}\n发布时间：{publish_time}\n\n举报类型：{category}\n举报原因：{reason}\n\n事实依据：{evidence}\n法律依据：{legal_basis}\n\n该信息严重侵犯我司合法权益，恳请平台依法删除处理。\n\n举报人：{reporter}\n联系方式：{phone}\n日期：{date}",
+      "keyword_weight": {
+        "谣言": 3,
+        "虚假": 3,
+        "诽谤": 2,
+        "人身攻击": 2,
+        "隐私": 2
+      }
+    },
+    "zhihu": {
+      "name": "知乎",
+      "max_length": 1000,
+      "preferred_categories": ["rumor_disinformation", "defamation_slander", "competitive_smear"],
+      "features": {
+        "supports_image": true,
+        "supports_link": true,
+        "requires_login": true,
+        "response_time": "2-5天",
+        "takedown_rate": 0.68,
+        "complaint_type": "内容举报",
+        "fast_channel": false,
+        "tips_priority": "事实澄清+法律依据"
+      },
+      "complaint_tips": [
+        "提供知乎回答/文章链接",
+        "截图保存证据",
+        "详细说明内容失实的具体点",
+        "提供官方声明或澄清材料"
+      ],
+      "template_short": "举报内容：{url}\n问题描述：{reason}\n事实澄清：{evidence}\n请求：删除不实内容",
+      "template_full": "尊敬的知乎社区管理团队：\n\n举报内容：{url}\n作者：{author}\n发布时间：{publish_time}\n\n举报原因：{reason}\n\n事实澄清：{evidence}\n\n法律依据：{legal_basis}\n\n该内容严重失实，对我司商誉造成重大损害。恳请平台删除该不实内容，并对发布者进行处理。\n\n举报人：{reporter}\n联系方式：{phone}\n日期：{date}",
+      "keyword_weight": {
+        "谣言": 3,
+        "虚假": 3,
+        "黑公关": 2,
+        "水军": 2,
+        "恶意": 1
+      }
+    },
+    "wechat": {
+      "name": "微信公众号",
+      "max_length": 2000,
+      "preferred_categories": ["infringement_ip", "defamation_slander", "trade_secrets_leak"],
+      "features": {
+        "supports_image": true,
+        "supports_link": true,
+        "requires_login": true,
+        "response_time": "3-7天",
+        "takedown_rate": 0.62,
+        "complaint_type": "侵权投诉",
+        "fast_channel": false,
+        "tips_priority": "权属证明+侵权对比"
+      },
+      "complaint_tips": [
+        "提供公众号文章链接",
+        "截图保存证据",
+        "说明侵权/诽谤的具体内容",
+        "提供权属证明材料（商标证/著作权证）"
+      ],
+      "template_short": "举报文章：{url}\n公众号：{author}\n问题类型：{reason}\n事实依据：{evidence}\n请求删除",
+      "template_full": "尊敬的微信公众平台：\n\n举报文章：{url}\n公众号名称：{author}\n发布时间：{publish_time}\n\n问题类型：{reason}\n\n事实依据：{evidence}\n\n法律依据：{legal_basis}\n\n该文章严重侵犯我司合法权益，恳请平台删除该文章，并对违规公众号进行处理。\n\n举报人：{reporter}\n联系方式：{phone}\n日期：{date}",
+      "keyword_weight": {
+        "侵权": 3,
+        "抄袭": 3,
+        "诽谤": 2,
+        "泄露": 2,
+        "冒用": 2
+      }
+    },
+    "douyin": {
+      "name": "抖音",
+      "max_length": 300,
+      "preferred_categories": ["defamation_slander", "privacy_violation", "rumor_disinformation"],
+      "features": {
+        "supports_image": true,
+        "supports_video": true,
+        "requires_login": true,
+        "response_time": "1-3天",
+        "takedown_rate": 0.72,
+        "complaint_type": "视频举报",
+        "fast_channel": true,
+        "tips_priority": "简洁+影响+证据"
+      },
+      "complaint_tips": [
+        "提供视频链接（必填）",
+        "截图/录屏保存证据",
+        "简洁说明问题（字数有限）",
+        "重点说明对企业/个人的影响"
+      ],
+      "template_short": "举报视频：{url}\n问题：{reason_short}\n证据：{evidence_short}\n请求删除",
+      "template_full": "举报对象：{url}\n发布者：{author}\n\n举报原因：{reason_short}\n\n事实依据：{evidence_short}\n\n请求：删除视频并处理发布者\n\n举报人：{reporter}\n日期：{date}",
+      "keyword_weight": {
+        "谣言": 3,
+        "诽谤": 3,
+        "人身攻击": 2,
+        "隐私": 2
+      }
+    },
+    "bilibili": {
+      "name": "B站",
+      "max_length": 800,
+      "preferred_categories": ["infringement_ip", "defamation_slander", "rumor_disinformation"],
+      "features": {
+        "supports_image": true,
+        "supports_link": true,
+        "requires_login": true,
+        "response_time": "2-5天",
+        "takedown_rate": 0.67,
+        "complaint_type": "内容举报",
+        "fast_channel": false,
+        "tips_priority": "时间点+证据+法律"
+      },
+      "complaint_tips": [
+        "提供视频/专栏链接",
+        "截图保存证据",
+        "说明问题的具体时间点",
+        "提供权属证明材料"
+      ],
+      "template_short": "举报内容：{url}\n问题描述：{reason}\n证据：{evidence}\n请求处理",
+      "template_full": "尊敬的B站管理团队：\n\n举报内容：{url}\nUP主：{author}\n发布时间：{publish_time}\n\n举报原因：{reason}\n\n事实依据：{evidence}\n\n法律依据：{legal_basis}\n\n恳请平台删除违规内容并处理发布者。\n\n举报人：{reporter}\n日期：{date}",
+      "keyword_weight": {
+        "侵权": 3,
+        "抄袭": 3,
+        "谣言": 2,
+        "诽谤": 2
+      }
+    },
+    "xiaohongshu": {
+      "name": "小红书",
+      "max_length": 500,
+      "preferred_categories": ["defamation_slander", "privacy_violation", "rumor_disinformation"],
+      "features": {
+        "supports_image": true,
+        "requires_login": true,
+        "response_time": "2-5天",
+        "takedown_rate": 0.65,
+        "complaint_type": "笔记举报",
+        "fast_channel": false,
+        "tips_priority": "截图+影响+诉求"
+      },
+      "complaint_tips": [
+        "提供笔记链接（必填）",
+        "截图保存证据",
+        "说明对企业/个人的影响",
+        "引用相关法律法规"
+      ],
+      "template_short": "举报笔记：{url}\n问题：{reason_short}\n证据：{evidence_short}\n请求删除",
+      "template_full": "举报对象：{url}\n发布者：{author}\n\n举报原因：{reason}\n\n事实依据：{evidence}\n\n法律依据：{legal_basis}\n\n请求：删除违规笔记\n\n举报人：{reporter}\n日期：{date}",
+      "keyword_weight": {
+        "谣言": 3,
+        "诽谤": 3,
+        "隐私": 2,
+        "人身攻击": 2
+      }
+    },
+    "toutiao": {
+      "name": "今日头条",
+      "max_length": 1000,
+      "preferred_categories": ["rumor_disinformation", "defamation_slander", "competitive_smear"],
+      "features": {
+        "supports_image": true,
+        "supports_link": true,
+        "requires_login": true,
+        "response_time": "1-3天",
+        "takedown_rate": 0.72,
+        "complaint_type": "文章举报",
+        "fast_channel": true,
+        "tips_priority": "事实+法律+影响"
+      },
+      "complaint_tips": [
+        "提供文章链接",
+        "截图保存证据",
+        "说明内容失实的具体点",
+        "提供官方声明或澄清材料"
+      ],
+      "template_short": "举报文章：{url}\n问题：{reason}\n证据：{evidence}\n请求删除",
+      "template_full": "尊敬的今日头条平台：\n\n举报文章：{url}\n作者：{author}\n发布时间：{publish_time}\n\n举报原因：{reason}\n\n事实依据：{evidence}\n\n法律依据：{legal_basis}\n\n恳请平台删除不实文章并处理发布者。\n\n举报人：{reporter}\n日期：{date}",
+      "keyword_weight": {
+        "谣言": 3,
+        "虚假": 3,
+        "黑公关": 2,
+        "水军": 2
+      }
+    },
+    "cac": {
+      "name": "中央网信办举报中心",
+      "max_length": 2000,
+      "preferred_categories": ["illegal_content", "rumor_disinformation", "privacy_violation"],
+      "features": {
+        "supports_image": true,
+        "supports_file": true,
+        "requires_registration": true,
+        "response_time": "5-15天",
+        "takedown_rate": 0.92,
+        "complaint_type": "网络举报",
+        "fast_channel": true,
+        "tips_priority": "法律+社会危害+证据"
+      },
+      "complaint_tips": [
+        "提供完整的举报信息",
+        "上传证据材料（截图/文件）",
+        "引用《网络安全法》等法律法规",
+        "说明社会危害性"
+      ],
+      "template_short": "举报网址：{url}\n举报类型：{category}\n举报理由：{reason}\n证据材料：{evidence}",
+      "template_full": "尊敬的中央网信办举报中心：\n\n举报网址：{url}\n网站名称：{platform}\n\n举报类型：{category}\n\n举报理由：{reason}\n\n事实依据：{evidence}\n\n法律依据：{legal_basis}\n\n该信息严重违反《网络安全法》等相关法律法规，恳请依法处理。\n\n举报人：{reporter}\n联系电话：{phone}\n电子邮箱：{email}\n日期：{date}",
+      "keyword_weight": {
+        "违法": 4,
+        "犯罪": 4,
+        "谣言": 3,
+        "隐私": 3,
+        "暴力": 3
+      }
+    },
+    "12321": {
+      "name": "12321网络不良与垃圾信息举报",
+      "max_length": 1500,
+      "preferred_categories": ["illegal_content", "rumor_disinformation", "spam"],
+      "features": {
+        "supports_image": true,
+        "requires_phone": true,
+        "response_time": "3-7天",
+        "takedown_rate": 0.87,
+        "complaint_type": "不良信息举报",
+        "fast_channel": true,
+        "tips_priority": "网址+类型+证据"
+      },
+      "complaint_tips": [
+        "提供举报网址（必填）",
+        "说明不良/垃圾信息类型",
+        "上传证据材料",
+        "保持联系电话畅通"
+      ],
+      "template_short": "举报网址：{url}\n举报类型：{category}\n举报理由：{reason}\n证据：{evidence}",
+      "template_full": "尊敬的12321举报中心：\n\n举报网址：{url}\n\n举报类型：{category}\n\n举报理由：{reason}\n\n证据材料：{evidence}\n\n法律依据：{legal_basis}\n\n恳请依法处理。\n\n举报人：{reporter}\n联系电话：{phone}\n日期：{date}",
+      "keyword_weight": {
+        "违法": 4,
+        "诈骗": 4,
+        "谣言": 3,
+        "垃圾": 2
+      }
+    },
+    "wechat_video": {
+      "name": "微信视频号",
+      "max_length": 300,
+      "preferred_categories": ["defamation_slander", "privacy_violation", "rumor_disinformation"],
+      "features": {
+        "supports_image": true,
+        "supports_video": true,
+        "requires_login": true,
+        "response_time": "2-5天",
+        "takedown_rate": 0.65,
+        "complaint_type": "视频举报",
+        "fast_channel": false,
+        "tips_priority": "简洁+证据+诉求"
+      },
+      "complaint_tips": [
+        "提供视频号链接",
+        "截图/录屏保存证据",
+        "简洁说明问题",
+        "重点说明影响"
+      ],
+      "template_short": "举报视频：{url}\n问题：{reason_short}\n诉求：请删除",
+      "template_full": "举报对象：{url}\n发布者：{author}\n\n举报原因：{reason_short}\n\n诉求：删除视频并处理\n\n举报人：{reporter}\n日期：{date}",
+      "keyword_weight": {
+        "谣言": 3,
+        "诽谤": 3,
+        "隐私": 2
+      }
+    },
+    "douban": {
+      "name": "豆瓣",
+      "max_length": 800,
+      "preferred_categories": ["defamation_slander", "rumor_disinformation", "competitive_smear"],
+      "features": {
+        "supports_image": true,
+        "requires_login": true,
+        "response_time": "3-7天",
+        "takedown_rate": 0.55,
+        "complaint_type": "内容举报",
+        "fast_channel": false,
+        "tips_priority": "事实+影响+法律"
+      },
+      "complaint_tips": [
+        "提供帖子/评论链接",
+        "截图保存证据",
+        "说明失实内容的具体点",
+        "提供官方澄清材料"
+      ],
+      "template_short": "举报内容：{url}\n问题：{reason}\n证据：{evidence}\n请求删除",
+      "template_full": "尊敬的豆瓣平台：\n\n举报内容：{url}\n发布者：{author}\n\n举报原因：{reason}\n\n事实依据：{evidence}\n\n法律依据：{legal_basis}\n\n恳请删除不实内容。\n\n举报人：{reporter}\n日期：{date}",
+      "keyword_weight": {
+        "谣言": 3,
+        "诽谤": 2,
+        "恶意": 1
+      }
+    },
+    "tieba": {
+      "name": "百度贴吧",
+      "max_length": 1000,
+      "preferred_categories": ["defamation_slander", "rumor_disinformation", "privacy_violation"],
+      "features": {
+        "supports_image": true,
+        "requires_login": true,
+        "response_time": "2-5天",
+        "takedown_rate": 0.60,
+        "complaint_type": "帖子举报",
+        "fast_channel": false,
+        "tips_priority": "链接+截图+影响"
+      },
+      "complaint_tips": [
+        "提供帖子链接",
+        "截图保存证据",
+        "说明对企业/个人的影响",
+        "引用相关法律法规"
+      ],
+      "template_short": "举报帖子：{url}\n问题：{reason}\n证据：{evidence}\n请求删除",
+      "template_full": "尊敬的百度贴吧：\n\n举报帖子：{url}\n发布者：{author}\n\n举报原因：{reason}\n\n事实依据：{evidence}\n\n法律依据：{legal_basis}\n\n恳请删除违规帖子。\n\n举报人：{reporter}\n日期：{date}",
+      "keyword_weight": {
+        "谣言": 3,
+        "诽谤": 2,
+        "人身攻击": 2,
+        "隐私": 2
+      }
+    },
+    "eastmoney": {
+      "name": "东方财富股吧",
+      "max_length": 2000,
+      "preferred_categories": ["rumor_disinformation", "defamation_slander", "competitive_smear"],
+      "features": {
+        "supports_image": true,
+        "supports_link": true,
+        "requires_login": false,
+        "response_time": "1-3天",
+        "takedown_rate": 0.70,
+        "complaint_type": "帖子举报",
+        "fast_channel": true,
+        "tips_priority": "股价影响+事实依据+法律依据"
+      },
+      "complaint_tips": [
+        "提供股吧帖子链接",
+        "截图保存证据（含发帖时间和内容）",
+        "说明虚假信息对股价/投资者的实际影响",
+        "引用《证券法》《刑法》相关条款"
+      ],
+      "template_short": "举报股吧帖：{url}\n问题：{reason}\n证据：{evidence}\n请求删除并处理",
+      "template_full": "尊敬的东方财富网管理团队：\n\n举报内容：{url}\n发布者：{author}\n发布时间：{publish_time}\n\n举报原因：{reason}\n\n事实依据：{evidence}\n\n法律依据：{legal_basis}\n\n该帖子散布不实信息，严重误导投资者，恳请删除并封禁发布者账号。\n\n举报人：{reporter}\n联系方式：{phone}\n日期：{date}",
+      "keyword_weight": {
+        "虚假": 4,
+        "造假": 4,
+        "暴跌": 3,
+        "跑路": 4,
+        "骗子": 3
+      }
+    },
+    "xueqiu": {
+      "name": "雪球",
+      "max_length": 3000,
+      "preferred_categories": ["rumor_disinformation", "defamation_slander", "competitive_smear"],
+      "features": {
+        "supports_image": true,
+        "supports_link": true,
+        "requires_login": true,
+        "response_time": "1-3天",
+        "takedown_rate": 0.72,
+        "complaint_type": "内容举报",
+        "fast_channel": true,
+        "tips_priority": "投资误导+事实澄清+法律依据"
+      },
+      "complaint_tips": [
+        "提供雪球帖子/讨论链接",
+        "说明内容如何误导投资决策",
+        "附上官方公告或权威数据对比",
+        "引用《证券法》禁止编造传播虚假信息条款"
+      ],
+      "template_short": "举报雪球帖：{url}\n问题：{reason}\n证据：{evidence}\n请求删除",
+      "template_full": "尊敬的雪球管理团队：\n\n举报内容：{url}\n发布者：{author}\n发布时间：{publish_time}\n\n举报原因：{reason}\n\n事实依据：{evidence}\n\n法律依据：{legal_basis}\n\n该内容涉嫌编造传播虚假证券信息，误导投资者，恳请删除处理。\n\n举报人：{reporter}\n联系方式：{phone}\n日期：{date}",
+      "keyword_weight": {
+        "虚假": 4,
+        "造假": 4,
+        "暴雷": 3,
+        "跑路": 4,
+        "内幕": 3
+      }
+    },
+    "tiantian": {
+      "name": "天天基金",
+      "max_length": 2000,
+      "preferred_categories": ["rumor_disinformation", "defamation_slander", "competitive_smear"],
+      "features": {
+        "supports_image": true,
+        "supports_link": true,
+        "requires_login": true,
+        "response_time": "1-3天",
+        "takedown_rate": 0.65,
+        "complaint_type": "帖子举报",
+        "fast_channel": false,
+        "tips_priority": "基金投资者保护+事实澄清+法律依据"
+      },
+      "complaint_tips": [
+        "提供基金讨论区帖子链接",
+        "说明虚假信息对基金投资者的影响",
+        "附上基金净值/持仓等官方数据",
+        "引用《基金法》相关条款"
+      ],
+      "template_short": "举报帖：{url}\n问题：{reason}\n证据：{evidence}\n请求处理",
+      "template_full": "尊敬的天天基金管理团队：\n\n举报内容：{url}\n发布者：{author}\n发布时间：{publish_time}\n\n举报原因：{reason}\n\n事实依据：{evidence}\n\n法律依据：{legal_basis}\n\n该帖子散布虚假信息，误导基金投资者，恳请删除并处理。\n\n举报人：{reporter}\n联系方式：{phone}\n日期：{date}",
+      "keyword_weight": {
+        "虚假": 4,
+        "骗子基金": 4,
+        "跑路": 4,
+        "暴跌": 3,
+        "坑人": 3
+      }
+    },
+    "tonghuashun": {
+      "name": "同花顺",
+      "max_length": 2000,
+      "preferred_categories": ["rumor_disinformation", "defamation_slander", "competitive_smear"],
+      "features": {
+        "supports_image": true,
+        "supports_link": true,
+        "requires_login": true,
+        "response_time": "1-3天",
+        "takedown_rate": 0.68,
+        "complaint_type": "帖子举报",
+        "fast_channel": false,
+        "tips_priority": "股价操纵举报+事实依据+法律依据"
+      },
+      "complaint_tips": [
+        "提供同花顺论坛帖子链接",
+        "截图保存完整帖子内容和评论",
+        "说明虚假信息对股价/投资者的误导",
+        "引用《证券法》第56条禁止编造传播虚假信息"
+      ],
+      "template_short": "举报帖：{url}\n问题：{reason}\n证据：{evidence}\n请求处理",
+      "template_full": "尊敬的同花顺管理团队：\n\n举报内容：{url}\n发布者：{author}\n发布时间：{publish_time}\n\n举报原因：{reason}\n\n事实依据：{evidence}\n\n法律依据：{legal_basis}\n\n该帖子散布不实证券信息，涉嫌误导投资者，恳请删除处理。\n\n举报人：{reporter}\n联系方式：{phone}\n日期：{date}",
+      "keyword_weight": {
+        "虚假": 4,
+        "造假": 4,
+        "暴跌": 3,
+        "骗子": 3,
+        "跑路": 4
+      }
+    },
+    "gelonghui": {
+      "name": "格隆汇",
+      "max_length": 2000,
+      "preferred_categories": ["rumor_disinformation", "defamation_slander", "competitive_smear"],
+      "features": {
+        "supports_image": true,
+        "supports_link": true,
+        "requires_login": true,
+        "response_time": "2-5天",
+        "takedown_rate": 0.60,
+        "complaint_type": "内容举报",
+        "fast_channel": false,
+        "tips_priority": "港股投资者保护+事实澄清+法律依据"
+      },
+      "complaint_tips": [
+        "提供格隆汇帖子/文章链接",
+        "说明内容对港股投资者的误导",
+        "附上港交所公告或权威数据",
+        "引用《证券及期货条例》相关条款"
+      ],
+      "template_short": "举报：{url}\n问题：{reason}\n证据：{evidence}\n请求删除",
+      "template_full": "尊敬的格隆汇管理团队：\n\n举报内容：{url}\n发布者：{author}\n发布时间：{publish_time}\n\n举报原因：{reason}\n\n事实依据：{evidence}\n\n法律依据：{legal_basis}\n\n该内容涉嫌传播虚假证券信息，误导投资者，恳请删除处理。\n\n举报人：{reporter}\n联系方式：{phone}\n日期：{date}",
+      "keyword_weight": {
+        "虚假": 4,
+        "暴跌": 3,
+        "造假": 4,
+        "跑路": 4,
+        "黑幕": 3
+      }
+    }
+  },
+  "platform_priority_for_quick_elimination": [
+    "cac",
+    "12321",
+    "weibo",
+    "douyin",
+    "toutiao",
+    "eastmoney",
+    "xueqiu",
+    "zhihu",
+    "wechat",
+    "tonghuashun",
+    "tiantian",
+    "xiaohongshu",
+    "bilibili",
+    "gelonghui",
+    "wechat_video",
+    "tieba",
+    "douban"
+  ]
+}

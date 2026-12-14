@@ -1,0 +1,193 @@
+{
+  "version": "2.0",
+  "description": "基于清朗行动指引的增强版投诉分类体系",
+  "categories": {
+    "rumor_disinformation": {
+      "name": "网络谣言",
+      "priority": 1,
+      "takedown_rate": 0.90,
+      "keywords": ["谣言", "虚假", "伪造", "捏造", "不实", "假新闻", "杜撰", "网传", "据悉", "知情人士", "内部消息"],
+      "sub_categories": [
+        {
+          "id": "economic_rumor",
+          "name": "经济金融谣言",
+          "keywords": ["跑路", "暴雷", "资金链断裂", "破产", "退市", "被查封"],
+          "takedown_rate": 0.92
+        },
+        {
+          "id": "product_rumor",
+          "name": "产品质量谣言",
+          "keywords": ["有毒", "致癌", "不合格", "召回", "下架"],
+          "takedown_rate": 0.88
+        },
+        {
+          "id": "management_rumor",
+          "name": "经营管理谣言",
+          "keywords": ["高管离职", "裁员", "被收购", "被调查", "被约谈"],
+          "takedown_rate": 0.85
+        }
+      ],
+      "regulatory_basis": [
+        "《网络信息内容生态治理规定》第六条、第七条",
+        "《互联网信息服务管理办法》第十五条",
+        "《治安管理处罚法》第二十五条",
+        "清朗行动·整治网络谣言专项行动",
+        "中央网信办《关于加强网络谣言治理的通知》"
+      ],
+      "evidence_template": "1.原文链接及截图\n2.事实对比说明\n3.权威来源反证（如官方公告、财报数据）",
+      "complaint_angle": "该内容属于网络谣言，编造虚假信息误导公众，严重扰乱网络传播秩序"
+    },
+    "defamation_slander": {
+      "name": "诽谤诋毁",
+      "priority": 2,
+      "takedown_rate": 0.85,
+      "keywords": ["诽谤", "诋毁", "污蔑", "抹黑", "中伤", "恶意攻击", "人身攻击", "黑", "喷", "无良"],
+      "sub_categories": [
+        {
+          "id": "personal_attack",
+          "name": "人身攻击",
+          "keywords": ["骗子", "无赖", "流氓", "败类", "人渣"],
+          "takedown_rate": 0.88
+        },
+        {
+          "id": "business_slander",
+          "name": "商业诽谤",
+          "keywords": ["黑心", "坑人", "割韭菜", "智商税", "坑爹"],
+          "takedown_rate": 0.82
+        }
+      ],
+      "regulatory_basis": [
+        "《民法典》第一千零二十四条（名誉权保护）",
+        "《刑法》第二百四十六条（诽谤罪）",
+        "清朗行动·整治网络暴力专项行动",
+        "《网络信息内容生态治理规定》第六条"
+      ],
+      "evidence_template": "1.原文链接及截图\n2.名誉损害证据\n3.恶意传播证据\n4.社会评价降低证据",
+      "complaint_angle": "该内容对我司进行恶意诽谤和人身攻击，严重侵犯名誉权"
+    },
+    "infringement_ip": {
+      "name": "侵权信息",
+      "priority": 3,
+      "takedown_rate": 0.92,
+      "keywords": ["侵权", "抄袭", "盗用", "冒用", "假冒", "仿冒", "未授权", "盗图", "洗稿"],
+      "sub_categories": [
+        {
+          "id": "trademark_infringement",
+          "name": "商标侵权",
+          "keywords": ["假冒", "仿冒", "山寨", "高仿"],
+          "takedown_rate": 0.95
+        },
+        {
+          "id": "copyright_infringement",
+          "name": "著作权侵权",
+          "keywords": ["抄袭", "盗用", "洗稿", "搬运"],
+          "takedown_rate": 0.90
+        }
+      ],
+      "regulatory_basis": [
+        "《著作权法》第五十二条",
+        "《商标法》第五十七条",
+        "《反不正当竞争法》第六条",
+        "《电子商务法》第四十二条"
+      ],
+      "evidence_template": "1.权属证明（商标证/著作权登记证）\n2.侵权对比截图\n3.授权文件（如有）",
+      "complaint_angle": "该内容侵犯我司知识产权，违反相关法律法规"
+    },
+    "trade_secrets_leak": {
+      "name": "商业秘密泄露",
+      "priority": 4,
+      "takedown_rate": 0.78,
+      "keywords": ["内部", "机密", "泄露", "曝光", "秘密", "未公开", "内幕", "内部文件"],
+      "regulatory_basis": [
+        "《反不正当竞争法》第九条",
+        "《刑法》第二百一十九条",
+        "《网络安全法》第四十四条"
+      ],
+      "evidence_template": "1.保密协议/保密条款\n2.信息泄露证据\n3.损害评估报告",
+      "complaint_angle": "该内容泄露我司商业秘密，严重损害我司合法权益"
+    },
+    "competitive_smear": {
+      "name": "商业诋毁",
+      "priority": 5,
+      "takedown_rate": 0.72,
+      "keywords": ["竞品", "竞争对手", "恶意竞争", "不正当竞争", "黑公关", "水军", "带节奏"],
+      "regulatory_basis": [
+        "《反不正当竞争法》第十一条",
+        "清朗行动·整治恶意营销专项行动",
+        "《网络信息内容生态治理规定》第六条"
+      ],
+      "evidence_template": "1.竞争对手关联证据\n2.恶意目的证据\n3.损害事实证据",
+      "complaint_angle": "该内容属于商业诋毁和恶意营销，破坏市场公平竞争秩序"
+    },
+    "privacy_violation": {
+      "name": "隐私侵犯",
+      "priority": 6,
+      "takedown_rate": 0.95,
+      "keywords": ["人肉", "曝光", "隐私", "个人信息", "住址", "电话", "身份证", "开盒", "社工"],
+      "regulatory_basis": [
+        "《个人信息保护法》第十条、第六十九条",
+        "《网络安全法》第四十四条",
+        "清朗行动·整治网络暴力专项行动",
+        "《民法典》第一千零三十四条"
+      ],
+      "evidence_template": "1.个人信息泄露证据\n2.隐私权侵害证据\n3.传播范围截图",
+      "complaint_angle": "该内容非法获取并公开我司/个人隐私信息，严重侵犯隐私权"
+    },
+    "illegal_content": {
+      "name": "违法违规内容",
+      "priority": 7,
+      "takedown_rate": 0.95,
+      "keywords": ["违法", "犯罪", "诈骗", "传销", "赌博", "色情", "暴力", "涉政", "涉军"],
+      "regulatory_basis": [
+        "《网络安全法》第十二条",
+        "《互联网信息服务管理办法》第十五条",
+        "《网络信息内容生态治理规定》第六条"
+      ],
+      "evidence_template": "1.违法行为证据\n2.危害社会公共利益证据\n3.相关法律法规依据",
+      "complaint_angle": "该内容涉嫌违法违规，违反国家法律法规"
+    },
+    "reputation_damage": {
+      "name": "商誉损害",
+      "priority": 8,
+      "takedown_rate": 0.68,
+      "keywords": ["丑化", "贬损", "恶意", "负面", "黑稿", "差评", "吐槽"],
+      "regulatory_basis": [
+        "《民法典》第一千零二十四条",
+        "《反不正当竞争法》第十一条"
+      ],
+      "evidence_template": "1.商誉损害证据\n2.恶意传播证据\n3.经济损失证据",
+      "complaint_angle": "该内容恶意损害我司商誉，造成重大经济损失"
+    }
+  },
+  "priority_order": [
+    "rumor_disinformation",
+    "infringement_ip",
+    "privacy_violation",
+    "illegal_content",
+    "defamation_slander",
+    "trade_secrets_leak",
+    "competitive_smear",
+    "reputation_damage"
+  ],
+  "clear_campaign_guidelines": {
+    "2024_focus": [
+      "整治网络谣言",
+      "整治网络暴力",
+      "整治恶意营销",
+      "整治未成年人网络环境",
+      "整治'自媒体'乱象"
+    ],
+    "2025_focus": [
+      "整治'自媒体'发布不实信息",
+      "整治短视频领域恶意营销",
+      "整治网络戾气",
+      "整治AI生成虚假信息"
+    ],
+    "complaint_keywords_map": {
+      "网络谣言": ["谣言", "不实", "虚假", "伪造"],
+      "网络暴力": ["网暴", "人肉", "攻击", "辱骂"],
+      "恶意营销": ["水军", "黑公关", "恶意营销", "带节奏"],
+      "自媒体乱象": ["标题党", "蹭热点", "恶意炒作"]
+    }
+  }
+}

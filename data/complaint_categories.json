@@ -1,0 +1,97 @@
+{
+  "categories": {
+    "disinformation": {
+      "name": "虚假信息",
+      "priority": 1,
+      "keywords": ["谣言", "虚假", "伪造", "捏造", "不实", "假新闻", "杜撰"],
+      "regulatory_basis": [
+        "《网络信息内容生态治理规定》第六条",
+        "《互联网信息服务管理办法》第十五条",
+        "清朗行动'整治网络谣言'专项行动"
+      ],
+      "evidence_requirements": ["原文截图", "事实对比", "权威来源反证"],
+      "takedown_rate": 0.85
+    },
+    "defamation": {
+      "name": "诽谤诋毁",
+      "priority": 2,
+      "keywords": ["诽谤", "诋毁", "污蔑", "抹黑", "中伤", "恶意攻击", "人身攻击"],
+      "regulatory_basis": [
+        "《民法典》第一千零二十四条",
+        "《刑法》第二百四十六条",
+        "清朗行动'整治网络暴力'专项行动"
+      ],
+      "evidence_requirements": ["名誉损害证据", "恶意传播证据", "社会评价降低证据"],
+      "takedown_rate": 0.80
+    },
+    "infringement": {
+      "name": "侵权信息",
+      "priority": 3,
+      "keywords": ["侵权", "抄袭", "盗用", "冒用", "假冒", "仿冒", "未授权"],
+      "regulatory_basis": [
+        "《著作权法》第五十二条",
+        "《商标法》第五十七条",
+        "《反不正当竞争法》第六条"
+      ],
+      "evidence_requirements": ["权属证明", "侵权对比", "授权文件"],
+      "takedown_rate": 0.90
+    },
+    "trade_secrets": {
+      "name": "商业秘密泄露",
+      "priority": 4,
+      "keywords": ["内部", "机密", "泄露", "曝光", "秘密", "未公开"],
+      "regulatory_basis": [
+        "《反不正当竞争法》第九条",
+        "《刑法》第二百一十九条"
+      ],
+      "evidence_requirements": ["保密协议", "信息泄露证据", "损害评估"],
+      "takedown_rate": 0.75
+    },
+    "competitive_smear": {
+      "name": "商业诋毁",
+      "priority": 5,
+      "keywords": ["竞品", "竞争对手", "恶意竞争", "不正当竞争", "黑公关"],
+      "regulatory_basis": [
+        "《反不正当竞争法》第十一条",
+        "清朗行动'整治恶意营销'专项行动"
+      ],
+      "evidence_requirements": ["竞争对手关联证据", "恶意目的证据", "损害事实证据"],
+      "takedown_rate": 0.70
+    },
+    "privacy_violation": {
+      "name": "隐私侵犯",
+      "priority": 6,
+      "keywords": ["人肉", "曝光", "隐私", "个人信息", "住址", "电话", "身份证"],
+      "regulatory_basis": [
+        "《个人信息保护法》第十条",
+        "《网络安全法》第四十四条",
+        "清朗行动'整治网络暴力'专项行动"
+      ],
+      "evidence_requirements": ["个人信息泄露证据", "隐私权侵害证据"],
+      "takedown_rate": 0.95
+    },
+    "illegal_content": {
+      "name": "违法违规内容",
+      "priority": 7,
+      "keywords": ["违法", "犯罪", "诈骗", "传销", "赌博", "色情", "暴力"],
+      "regulatory_basis": [
+        "《网络安全法》第十二条",
+        "《互联网信息服务管理办法》第十五条"
+      ],
+      "evidence_requirements": ["违法行为证据", "危害社会公共利益证据"],
+      "takedown_rate": 0.95
+    },
+    "reputation_damage": {
+      "name": "商誉损害",
+      "priority": 8,
+      "keywords": ["丑化", "贬损", "恶意", "负面", "黑稿", "水军"],
+      "regulatory_basis": [
+        "《民法典》第一千零二十四条",
+        "《反不正当竞争法》第十一条"
+      ],
+      "evidence_requirements": ["商誉损害证据", "恶意传播证据", "经济损失证据"],
+      "takedown_rate": 0.65
+    }
+  },
+  "priority_order": ["disinformation", "infringement", "privacy_violation", "illegal_content", "defamation", "trade_secrets", "competitive_smear", "reputation_damage"]
+}
