@@ -178,7 +178,7 @@ python -m pytest tests/test_delivery_guard.py -q
 
 ### License
 
-[MIT](LICENSE) © 2026 xiaciyiding24
+MIT License © 2026 xiaciyiding24 · 可自由使用、复制、修改、合并、发布、分发、再许可及销售，须保留版权与许可声明。见 [LICENSE](LICENSE)。
 
 ---
 
