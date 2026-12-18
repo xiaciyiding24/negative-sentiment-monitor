@@ -64,10 +64,12 @@ class TestDeliveryGuard(unittest.TestCase):
         self.assertTrue(agent_path.exists(), "agent 文件不存在")
     
     def test_avatar_exists(self):
-        """测试头像文件存在"""
-        avatar_path = self.root / "avatars" / "expert.png"
-        # 头像在打包时生成,此处仅检查目录
-        self.assertTrue(avatar_path.parent.exists(), "avatars 目录不存在")
+        """头像由平台自动生成：plugin.json 保留 avatar 字段即可，不要求仓库内 avatars 目录"""
+        plugin_path = self.root / ".codebuddy-plugin" / "plugin.json"
+        with open(plugin_path, 'r', encoding='utf-8') as f:
+            plugin = json.load(f)
+        self.assertIn("avatar", plugin, "plugin.json 缺少 avatar 字段")
+        self.assertIsInstance(plugin["avatar"], str, "avatar 必须是字符串")
     
     def test_scripts_count(self):
         """测试 scripts 目录文件数量"""

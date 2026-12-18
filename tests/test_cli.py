@@ -103,7 +103,7 @@ class TestStatusCommand(CLITestBase):
             code = cli.main(["status"])
         self.assertEqual(code, 0)
         data = json.loads(buf.getvalue())
-        self.assertEqual(data["version"], "2.0.0")
+        self.assertEqual(data["version"], "3.0.0")
         self.assertTrue(data["database_ready"])
         self.assertIn("platform_capabilities", data)
         self.assertEqual(data["platform_capabilities"]["wechat"]["mode"],

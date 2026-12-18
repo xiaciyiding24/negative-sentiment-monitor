@@ -1,6 +1,7 @@
 {
   "name": "negative-sentiment-monitor",
   "version": "3.0.0",
+  "license": "MIT",
   "description": "负面舆情监控与投诉方案生成工具：45 个采集位（4 条在线通道）、252 个负面词、25 条规则，带溯源/核实参考信号、SQLite 留档、告警与实验性日报；投诉只出待审草稿，不自动提交。",
   "displayName": {
     "zh": "舆情监控助手",

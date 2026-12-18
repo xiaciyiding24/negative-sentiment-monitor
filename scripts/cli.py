@@ -171,7 +171,7 @@ def cmd_status(args):
                                      "note": "降级模板，未实装在线通道"}
 
     _print_json({
-        "version": "2.0.0",
+        "version": "3.0.0",
         "database_ready": db_ok,
         "db_stats": db_stats,
         "monitors_configured": len(cm.get_monitors()),
@@ -205,7 +205,7 @@ def cmd_init(args):
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="negative-sentiment-monitor",
-        description="负面舆情监控与一键投诉处理 CLI (v2.0.0)"
+        description="负面舆情监控与一键投诉处理 CLI (v3.0.0)"
     )
     sub = parser.add_subparsers(dest="command")
 
