@@ -30,6 +30,9 @@
 **手动克隆与运行 / Clone and run by hand**（Windows PowerShell，或任何有 Git + Python 的 shell）：
 
 ```bash
+# 一条命令安装（推荐，自动识别 SKILL.md）/ one-command install via skills CLI
+npx skills@latest add xiaciyiding24/negative-sentiment-monitor
+# 或者 / or clone the repo
 git clone https://github.com/xiaciyiding24/negative-sentiment-monitor.git
 cd negative-sentiment-monitor
 python -m pip install -r requirements.txt
