@@ -1,5 +1,5 @@
 # negative-sentiment-monitor
-**Start here / 从这里开始** · [⚡ Quickstart / 30 秒上手](#quickstart) · [English](#english) · [Download ZIP / 下载](https://github.com/xiaciyiding24/negative-sentiment-monitor/releases/latest/download/negative-sentiment-monitor.zip) · [All 29 Skills / 全部合集](https://github.com/xiaciyiding24/xiaciyiding24)
+**Start here / 从这里开始** · [⚡ Quickstart / 30 秒上手](#quickstart) · [English](#english) · [Download ZIP / 下载](https://github.com/xiaciyiding24/negative-sentiment-monitor/releases/latest/download/negative-sentiment-monitor.zip) · [All 30 Skills / 全部合集](https://github.com/xiaciyiding24/xiaciyiding24)
 
 <a id="top"></a>
 
@@ -23,7 +23,7 @@
 
 > Install the `negative-sentiment-monitor` skill from https://github.com/xiaciyiding24/negative-sentiment-monitor. Read SKILL.md, check `python scripts/cli.py --help`, initialize the store, add one monitor, and run one small scan on live channels. Complaint output is a draft for human review only — do not submit anything. Report the results or any errors.
 
-[![Download ZIP](https://img.shields.io/badge/Download_ZIP-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/negative-sentiment-monitor/releases/latest/download/negative-sentiment-monitor.zip) [![All 29 Skills](https://img.shields.io/badge/All_29_Skills-0969da?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/xiaciyiding24)
+[![Download ZIP](https://img.shields.io/badge/Download_ZIP-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/negative-sentiment-monitor/releases/latest/download/negative-sentiment-monitor.zip) [![All 30 Skills](https://img.shields.io/badge/All_30_Skills-0969da?style=for-the-badge&logo=github&logoColor=white)](https://github.com/xiaciyiding24/xiaciyiding24)
 
 ⭐ [喜欢就点个 Star / Star this repo](https://github.com/xiaciyiding24/negative-sentiment-monitor/stargazers) — 你的 Star 会帮助更多人发现这个 Skill。/ Your star helps more people discover it.
 
