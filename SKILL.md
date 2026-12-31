@@ -1,8 +1,8 @@
 ---
 name: negative-sentiment-monitor
 description: "负面舆情监控与投诉方案生成 Skill：45 个已注册采集位（4 条在线通道）、252 个负面词、25 条规则，来源可信度/传播/交叉核实参考信号，SQLite 本地留档，CLI/MCP/对话入口，邮件与 Webhook 告警；投诉只生成待人工审核的草稿，不自动提交。"
-display_name: 负面舆情监控与一键投诉处理
-display_name_en: Negative Sentiment Monitor
+display_name: "负面舆情监控与投诉草稿"
+display_name_en: "Negative Sentiment Monitor & Complaint Drafts"
 description_zh: "本地优先的负面舆情监控与投诉方案生成工具：45 个已注册采集位（4 条在线通道），252 个负面词与 25 条规则，来源可信度/传播/交叉核实参考信号，SQLite 留档，20 个 MCP 工具，告警与实验性日报导出。投诉仅生成供人工审核的草稿，不自动提交，不保证投诉结果。"
 description_en: "A local-first skill for negative sentiment monitoring and complaint drafting: 45 registered source slots (4 live channels), 252 negative terms, 25 rules, heuristic source and cross-check signals, SQLite storage, 20 MCP tools, alerts and experimental report exports. Complaint output is a draft for human review only; nothing is auto-submitted and no outcome is guaranteed."
 version: 3.0.0
